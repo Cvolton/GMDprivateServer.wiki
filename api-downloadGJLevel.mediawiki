@@ -1,0 +1,36 @@
+{| class="wikitable"
+!colspan="2"|Post request details:
+|-
+!Item
+!Example Value
+!Description
+|-
+|gameVersion
+|21
+|Game Version without the dot - 2.1 = 21, unused by RobTop's server, used for backwards compatibility on the GDPS
+|-
+|binaryVersion
+|33
+|Version of the Geometry Dash binary. Unused by the server
+|-
+|gdw
+|0
+|Whether or not you're playing GDW
+|-
+|levelID
+|6666
+|ID of the desired level
+|-
+|inc
+|1
+|unknown
+|-
+|extras
+|0
+|unknown
+|-
+|secret
+|Wmfd2893gb7
+|Geometry Dash Signature
+|}
+gameVersion: 
