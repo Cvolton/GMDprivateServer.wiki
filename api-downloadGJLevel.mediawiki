@@ -1,5 +1,5 @@
 {| class="wikitable"
-!colspan="2"|Post request details:
+!colspan="3"|Post request details:
 |-
 !Item
 !Example Value
