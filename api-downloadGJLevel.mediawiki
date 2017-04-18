@@ -33,4 +33,3 @@
 |Wmfd2893gb7
 |Geometry Dash Signature
 |}
-gameVersion: 
