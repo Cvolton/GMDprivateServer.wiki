@@ -45,7 +45,7 @@ You need these files:
   
 ### WARNING: !!UNOFFICAL STEPS!! | THIS TUTORIAL SUGGESTED BY hiimjustin000 AND NOT TESTED  
 •Go to Geometry Dash [RobTop Games AB] (v2.11 v2.1.1 Univ LP os80)-Ghay.rc336_932/Payload/Geometry Dash.app/GeometryJump and open your text editor.  
-••Search http://www.boomlings.com/  
+•Search http://www.boomlings.com/  
 •Change with your root link. Example: http://gdps.emreoyun.xyz/ (Careful! Need exact letter count)  
 •Now, Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL2RhdGFiYXNlL3 (Base 64 Encoded -> http://www.boomlings.com/database/)  
 •Change with your root link encoded with base64 including database/. Example: http://gdps.emreoyun.xyz/database/ -> aHR0cDovL2dkcHMuZW1yZW95dW4ueHl6L2RhdGFiYXNlL3 | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
