@@ -33,7 +33,8 @@ NOTE: IF YOU GET ERROR ABOUT BYTE CHANGE ERROR: DON'T CONTINUE AND FOLLOW THIS S
 •Save the file as yourgdpsname.exe  
 •Run and profit!!!  
 ### Video Tutorial:
-@Cvolton made a tutorial: [Watch Here](https://www.youtube.com/watch?v=jvYyE8BXhtc)
+@Cvolton made a tutorial: [Watch Here](https://www.youtube.com/watch?v=jvYyE8BXhtc)  
+Note: I think it's outdated. So follow the text version.  
 
 ## Android:
 
