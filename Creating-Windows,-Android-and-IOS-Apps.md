@@ -37,6 +37,7 @@ NOTE: IF YOU GET ERROR ABOUT BYTE CHANGE ERROR: DON'T CONTINUE AND FOLLOW THIS S
 Note: I think it's outdated. So follow the text version.  
 
 ## Android:
+Coming Soon...  
 
 ## IOS:
 You need these files:  
