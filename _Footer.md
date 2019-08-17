@@ -1,1 +1,1 @@
-Wiki List:
+All Wiki Pages:
