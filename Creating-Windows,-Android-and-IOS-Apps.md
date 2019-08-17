@@ -11,7 +11,7 @@ Now Follow This Steps:
 •Search http://www.boomlings.com/  
 •Change with your root link. Example: http://gdps.emreoyun.xyz/ (Careful! Need exact letter count)  
 •Now, Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL2RhdGFiYXNlL3 (Base 64 Encoded -> http://www.boomlings.com/database/)  
-•Change with your root link encoded with base64. Example: http://gdps.emreoyun.xyz/database/ -> aHR0cDovL2dkcHMuZW1yZW95dW4ueHl6L2RhdGFiYXNlL3 | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
+•Change with your root link encoded with base64 including database/. Example: http://gdps.emreoyun.xyz/database/ -> aHR0cDovL2dkcHMuZW1yZW95dW4ueHl6L2RhdGFiYXNlL3 | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
 
 ***
 
@@ -20,6 +20,16 @@ NOTE: IF YOU GET ERROR ABOUT BYTE CHANGE ERROR: DON'T CONTINUE AND FOLLOW THIS S
 
 ***
 
+•Now Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL3 (Base 64 Encoded -> http://www.boomlings.com/)  
+•Change with your root link encoded with base64. Example: http://gdps.emreoyun.xyz/ -> aHR0cDovL2dkcHMuZW1yZW95dW4ueHl6L 
+
+***
+
+NOTE: IF YOU GET ERROR ABOUT BYTE CHANGE ERROR: DON'T CONTINUE AND FOLLOW THIS STEPS:  
+•On Your Encoded Web Link, remove last "w==" only and got fixes.  
+
+***
+ 
 •Save the file as yourgdpsname.exe  
 •Run and profit!!!  
 ### Video Tutorial:
