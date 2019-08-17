@@ -1,5 +1,4 @@
-This wiki shows how to compile GD for your server.
-Coming Soon...
+This wiki shows how to compile GD clients for your server.  
 ## Windows:
 ### Text Version:
 You need these programs:  
