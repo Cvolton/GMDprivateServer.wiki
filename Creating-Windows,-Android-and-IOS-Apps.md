@@ -10,8 +10,16 @@ Now Follow This Steps:
 •Open Geometry Dash.exe with HxD Portable  
 •Search http://www.boomlings.com/  
 •Change with your root link. Example: http://gdps.emreoyun.xyz/ (Careful! Need exact letter count)  
-•Now, Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tLw==  
-•Change with your root link encoded with base64. Example: http://gdps.emreoyun.xyz/ -> aHR0cDovL2dkcHMuZW1yZW95dW4ueHl6Lw== | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
+•Now, Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL2RhdGFiYXNlL3 (Base 64 Encoded -> http://www.boomlings.com/database/)  
+•Change with your root link encoded with base64. Example: http://gdps.emreoyun.xyz/database/ -> aHR0cDovL2dkcHMuZW1yZW95dW4ueHl6L2RhdGFiYXNlL3 | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
+
+***
+
+NOTE: IF YOU GET ERROR ABOUT BYTE CHANGE ERROR: DON'T CONTINUE AND FOLLOW THIS STEPS:  
+•On Your Encoded Web Link, remove last "w==" and add "3" to fix it.  
+
+***
+
 •Save the file as yourgdpsname.exe  
 •Run and profit!!!  
 ### Video Tutorial:
