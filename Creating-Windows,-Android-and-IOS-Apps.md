@@ -40,7 +40,7 @@ Coming Soon...
 
 ## IOS:
 You need these files:  
-•[Geometry Dash IPA File(Installer for IOS)](http://download.emreoyun.xyz/Geometry%20Dash.ipa)  
+•[Geometry Dash IPA File(Installer for IOS)(Updated Link)](http://download.emreoyun.com/GD-v2.11-(emreoyun.com).ipa)  
 •[WinRaR](https://rarlab.com)
   
 ### WARNING: !!UNOFFICAL STEPS!! | THIS TUTORIAL SUGGESTED BY hiimjustin000 AND NOT TESTED  
