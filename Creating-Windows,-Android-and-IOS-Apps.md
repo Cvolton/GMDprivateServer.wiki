@@ -47,19 +47,19 @@ Things You Need
 
 •Steps:
 
-•Download the GD APK file and open it with apk editor pro and select simple edit
+•Download the GD APK file and open it with Apk Editor Pro and select simple edit
 
 •go to lib and armabi folder then save the `libcocos2dcpp.so` by tapping the floppy disk logo it will let you select what/where location the file will saved and make sure you saved it in the location that u know.
 
-•Example: /sdcard0/GDPStest
+•Example: `/sdcard0/GDPStest`
 
 •Then close to the app and open the app again but select common edit.
 
 •change the package name so it can't the original gd 
 
 •Example:
-com.robtopx.geometryjump to
-com.gdpssxx.yourgdpsname
+`com.robtopx.geometryjump` to
+`com.gdpssxx.yourgdpsname`
 
 NOTE: make sure it has the same length as the old package name or the application won't work
 
@@ -69,9 +69,9 @@ NOTE: make sure it has the same length as the old package name or the applicatio
 
 •After you wait for a while it should be successful and go to the location of the app and rename it anything you want so it won't get replaced.  but don't remove`.apk` .
 
-Location is /sdcard/ApkEditor/tmp/gen_signed.apk
+Location is `/sdcard/ApkEditor/tmp/gen_signed.apk`
 
-•Example: gdpstestgen_signed.apk
+•Example: `gdpstestgen_signed.apk`
 
 •Note For HEX Editor: to search the things that you do the buttons are `Find` and `Find Next` to replace check the `Find and Replace ` and `Replace All`.
 
@@ -100,7 +100,7 @@ NOTE: IF YOU GET ERROR ABOUT BYTE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS S
 
 •Then Search for the app package name and replace it with your packages name.
 
-•Example: com.robtopx.geometryjump to com.gdpssxx.yourgdpsname.
+•Example: `com.robtopx.geometryjump` to `com.gdpssxx.yourgdpsname`.
 
 •And Save by Tapping The Floppy Disk logo.
 
@@ -110,9 +110,9 @@ NOTE: IF YOU GET ERROR ABOUT BYTE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS S
 •Package Name (3 items replaced)
 •If it says 1 u didn't replace them all.
 
-•Open APK Editor and find the file that u renamed.
+•Open APK Editor Proand find the file that u renamed.
 
-•TheGDPS we named is: gdpstestgen_signed.apk open it and select simple edit.
+•The GDPS we named is: `gdpstestgen_signed.apk` open it and select simple edit.
 
 •Go to lib and armabi and replace the `libcocos2dcpp.so` with the new one by tapping the pencil logo.
 
