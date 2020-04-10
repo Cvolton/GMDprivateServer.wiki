@@ -8,7 +8,7 @@ Ok Everyone I will Teach You How To Put The Re-uploaded Levels To Your Reupload 
 
 3.after you play for a while quit to your gdps then go to your phpMyAdmin Account then go to users table..
 
-4.find your Reupload Account..Then You Memories The userID And extID...
+4.find your Reupload Account..Then You Memorize The userID And extID...
 
 5.Open Filezilla To Then login to your gdps website then go to /database/tools and Download levelReupload.php
 
