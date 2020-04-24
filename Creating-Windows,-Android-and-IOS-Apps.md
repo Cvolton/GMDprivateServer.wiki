@@ -36,7 +36,8 @@ NOTE: IF YOU GET ERROR ABOUT BYTE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS S
 Note: I think it's outdated. So follow the text version.  
 
 ## Android:
-Things You Need
+Things You Need:
+
 •[APK Editor Pro](http://www.mediafire.com/file/wht4159pyvqf1si/APK-Editor-Pro-v1.9.7-Mod-www.ReXdl.com.apk/file)
 
 •[HEX Editor](http://www.mediafire.com/file/9wq0p4hxhcqfhv8/HEX_Editor_v2.8.1_apkpure.com.apk/file)
@@ -161,3 +162,5 @@ NOTE: IF YOUR APP DOESN'T WORK WELL, FOLLOW THIS STEPS:
 ***
  
 •Compress as ZIP and rename it to an IPA (Make sure you have hide file extensions off).  
+
+## Congratulations you created your client. If your client failed, you can ask the community.
