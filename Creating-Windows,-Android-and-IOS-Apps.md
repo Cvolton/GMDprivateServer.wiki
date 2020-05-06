@@ -1,5 +1,9 @@
 This wiki shows how to compile GD clients for your server.  
+# CAREFUL: You can't add or delete bytes to files, otherwise it will not work. If you get error about size change on Hex Editor, DON'T DO IT.
+
 ## Windows:
+Added by [EMREOYUN](https://github.com/emreoyun)
+
 ### Text Version:
 You need these programs:  
 •[Geometry Dash PC](http://www.mediafire.com/file/zvy1554tsdd2qd6/Geometry_Dash_2.11_PC.zip/file)  
@@ -8,23 +12,23 @@ You need these programs:
 Now Follow This Steps:  
 •Open Geometry Dash.exe with HxD Portable  
 •Search http://www.boomlings.com/  
-•Change with your root link. Example: http://gdps.emreoyun.xyz/ (Careful! Need exact letter count)  
+•Change with your root link. Example: http://gdps.emreoyun.com/ (Careful! Need exact letter count)  
 •Now, Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL2RhdGFiYXNlL3 (Base 64 Encoded -> http://www.boomlings.com/database/)  
-•Change with your root link encoded with base64 including database/. Example: http://gdps.emreoyun.xyz/database/ -> aHR0cDovL2dkcHMuZW1yZW95dW4ueHl6L2RhdGFiYXNlL3 | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
+•Change with your root link encoded with base64 including database/. Example: http://gdps.emreoyun.com/database/ -> aHR0cDovL2dkcHMuZW1yZW95dW4uY29tL2RhdGFiYXNlL3 | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
 
 ***
 
-NOTE: IF YOU GET ERROR ABOUT BYTE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS STEPS:  
+NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS STEPS:  
 •On Your Encoded Web Link, remove last "w==" and add "3" to fix it.  
 
 ***
 
 •Now Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL3 (Base 64 Encoded -> http://www.boomlings.com/)  
-•Change with your root link encoded with base64. Example: http://gdps.emreoyun.xyz/ -> aHR0cDovL2dkcHMuZW1yZW95dW4ueHl6L 
+•Change with your root link encoded with base64. Example: http://gdps.emreoyun.com/ -> aHR0cDovL2dkcHMuZW1yZW95dW4uY29tL3 
 
 ***
 
-NOTE: IF YOU GET ERROR ABOUT BYTE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS STEPS:  
+NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS STEPS:  
 •On Your Encoded Web Link, remove last "w==" only and got fixes.  
 
 ***
@@ -36,6 +40,8 @@ NOTE: IF YOU GET ERROR ABOUT BYTE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS S
 Note: I think it's outdated. So follow the text version.  
 
 ## Android:
+Added by Yeet#2560(Discord)
+
 Things You Need:
 
 •[APK Editor Pro](http://www.mediafire.com/file/wht4159pyvqf1si/APK-Editor-Pro-v1.9.7-Mod-www.ReXdl.com.apk/file)
@@ -46,11 +52,11 @@ Things You Need:
 
 •Your Brain
 
-•Steps:
+Steps:
 
 •Download the GD APK file and open it with Apk Editor Pro and select simple edit
 
-•go to lib and armabi folder then save the `libcocos2dcpp.so` by tapping the floppy disk logo it will let you select what/where location the file will saved and make sure you saved it in the location that u know.
+•Go to lib and armabi folder then save the `libcocos2dcpp.so` by tapping the floppy disk logo it will let you select what/where location the file will saved and make sure you saved it in the location that u know.
 
 •Example: `/sdcard0/GDPStest`
 
@@ -79,23 +85,23 @@ Location is `/sdcard/ApkEditor/tmp/gen_signed.apk`
 •Open HEX Editor And Open `libcocos2dcpp.so`
 •Search Set the Hex Fragment to String then search for 
 http://www.boomlings.com/  
-•Change with your root link. Example: http://gdps.emreoyun.xyz/ (Careful! Need exact letter count)  
+•Change with your root link. Example: http://gdps.emreoyun.com/ (Careful! Need exact letter count)  
 •Now, Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL2RhdGFiYXNlL3 (Base 64 Encoded -> http://www.boomlings.com/database/)  
-•Change with your root link encoded with base64 including database/. Example: http://gdps.emreoyun.xyz/database/ -> aHR0cDovL2dkcHMuZW1yZW95dW4ueHl6L2RhdGFiYXNlL3 | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
+•Change with your root link encoded with base64 including database/. Example: http://gdps.emreoyun.com/database/ -> aHR0cDovL2dkcHMuZW1yZW95dW4uY29tL2RhdGFiYXNlL3 | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
 
 ***
 
-NOTE: IF YOU GET ERROR ABOUT BYTE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS STEPS:  
+NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS STEPS:  
 •On Your Encoded Web Link, remove last "w==" and add "3" to fix it.  
 
 ***
 
 •Now Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL3 (Base 64 Encoded -> http://www.boomlings.com/)  
-•Change with your root link encoded with base64. Example: http://gdps.emreoyun.xyz/ -> aHR0cDovL2dkcHMuZW1yZW95dW4ueHl6L 
+•Change with your root link encoded with base64. Example: http://gdps.emreoyun.com/ -> aHR0cDovL2dkcHMuZW1yZW95dW4uY29tL3 
 
 ***
 
-NOTE: IF YOU GET ERROR ABOUT BYTE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS STEPS:  
+NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS STEPS:  
 •On Your Encoded Web Link, remove last "w==" only and got fixes.  
 
 
@@ -133,16 +139,19 @@ That's all :)
 
 
 ## IOS:
+Suggested by [hiimjustin000](https://github.com/hiimjustin000)
+
 You need these files:  
-•[Geometry Dash IPA File(Installer for IOS)(Updated Link)](http://download.emreoyun.com/GD-v2.11-(emreoyun.com).ipa)  
+•[Geometry Dash IPA File(Installer for IOS)(Updated Link)](https://download.emreoyun.com/GD-v2.11-(emreoyun.com).ipa) If this file is not available, send e-mail to [here](mailto:emre0447@gmail.com)
+
 •[WinRaR](https://rarlab.com)
   
 ### WARNING: !!UNOFFICAL STEPS!! | THIS TUTORIAL SUGGESTED BY hiimjustin000 AND NOT TESTED  
 •Go to Geometry Dash/Payload/Geometry Dash.app/GeometryJump and open your text editor.  
 •Search http://www.boomlings.com/  
-•Change with your root link. Example: http://gdps.emreoyun.xyz/ (Careful! Need exact letter count)  
+•Change with your root link. Example: http://gdps.emreoyun.com/ (Careful! Need exact letter count)  
 •Now, Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL2RhdGFiYXNlL3 (Base 64 Encoded -> http://www.boomlings.com/database/)  
-•Change with your root link encoded with base64 including database/. Example: http://gdps.emreoyun.xyz/database/ -> aHR0cDovL2dkcHMuZW1yZW95dW4ueHl6L2RhdGFiYXNlL3 | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
+•Change with your root link encoded with base64 including database/. Example: http://gdps.emreoyun.com/database/ -> aHR0cDovL2dkcHMuZW1yZW95dW4uY29tL2RhdGFiYXNlL3 | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
 
 ***
 
@@ -152,7 +161,7 @@ NOTE: IF YOUR APP DOESN'T WORK WELL, FOLLOW THIS STEPS:
 ***
 
 •Now Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL3 (Base 64 Encoded -> http://www.boomlings.com/)  
-•Change with your root link encoded with base64. Example: http://gdps.emreoyun.xyz/ -> aHR0cDovL2dkcHMuZW1yZW95dW4ueHl6L 
+•Change with your root link encoded with base64. Example: http://gdps.emreoyun.com/ -> aHR0cDovL2dkcHMuZW1yZW95dW4uY29tL3 
 
 ***
 
