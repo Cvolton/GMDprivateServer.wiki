@@ -44,7 +44,7 @@ Added by Yeet#2560(Discord)
 
 Things You Need:
 
-•[APK Editor Pro](http://www.mediafire.com/file/wht4159pyvqf1si/APK-Editor-Pro-v1.9.7-Mod-www.ReXdl.com.apk/file)
+•[APK Editor Pro] `download on rexdl and pic 1.9.7`
 
 •[HEX Editor](http://www.mediafire.com/file/9wq0p4hxhcqfhv8/HEX_Editor_v2.8.1_apkpure.com.apk/file)
 
