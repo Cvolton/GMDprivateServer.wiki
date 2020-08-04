@@ -16,7 +16,7 @@ Now Follow This Steps:
 
 ***
 
-NOTE: If you have additional folder in your link (Example: http://yourlink.com/red/ -> red is additional folder), you need search your link before database/ (Example: http://yourlink.com/red/database/ -> Search http://yourlink.com/red/)
+NOTE: If you have additional folder in your link (Example: http://emreoyun.com/red/ -> red is additional folder), you need search your link before database/ (Example: http://emreoyun.com/red/database/ -> Search http://emreoyun.com/red/)
 
 ***
 
@@ -96,7 +96,7 @@ http://www.boomlings.com/
 
 ***
 
-NOTE: If you have additional folder in your link (Example: http://yourlink.com/red/ -> red is additional folder), you need search your link before database/ (Example: http://yourlink.com/red/database/ -> Search http://yourlink.com/red/)
+NOTE: If you have additional folder in your link (Example: http://emreoyun.com/red/ -> red is additional folder), you need search your link before database/ (Example: http://emreoyun.com/red/database/ -> Search http://emreoyun.com/red/)
 
 ***
 
@@ -167,7 +167,7 @@ You need these files:
 
 ***
 
-NOTE: If you have additional folder in your link (Example: http://yourlink.com/red/ -> red is additional folder), you need search your link before database/ (Example: http://yourlink.com/red/database/ -> Search http://yourlink.com/red/)
+NOTE: If you have additional folder in your link (Example: http://emreoyun.com/red/ -> red is additional folder), you need search your link before database/ (Example: http://emreoyun.com/red/database/ -> Search http://emreoyun.com/red/)
 
 ***
 
