@@ -13,6 +13,7 @@ Now Follow This Steps:
 •Open Geometry Dash.exe with HxD Portable  
 •Search http://www.boomlings.com/  
 •Change with your root link. Example: http://gdps.emreoyun.com/ (Careful! Need exact letter count)  
+NOTE: If you have additional folder in your link (Example: http://yourlink.com/red/ -> red is additional folder), you need search your link before database/ (Example: http://yourlink.com/red/database/ -> Search http://yourlink.com/red/)
 •Now, Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL2RhdGFiYXNlL3 (Base 64 Encoded -> http://www.boomlings.com/database/)  
 •Change with your root link encoded with base64 including database/. Example: http://gdps.emreoyun.com/database/ -> aHR0cDovL2dkcHMuZW1yZW95dW4uY29tL2RhdGFiYXNlL3 | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
 
@@ -86,6 +87,7 @@ Location is `/sdcard/ApkEditor/tmp/gen_signed.apk`
 •Search Set the Hex Fragment to String then search for 
 http://www.boomlings.com/  
 •Change with your root link. Example: http://gdps.emreoyun.com/ (Careful! Need exact letter count)  
+NOTE: If you have additional folder in your link (Example: http://yourlink.com/red/ -> red is additional folder), you need search your link before database/ (Example: http://yourlink.com/red/database/ -> Search http://yourlink.com/red/)
 •Now, Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL2RhdGFiYXNlL3 (Base 64 Encoded -> http://www.boomlings.com/database/)  
 •Change with your root link encoded with base64 including database/. Example: http://gdps.emreoyun.com/database/ -> aHR0cDovL2dkcHMuZW1yZW95dW4uY29tL2RhdGFiYXNlL3 | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
 
@@ -150,6 +152,7 @@ You need these files:
 •Go to Geometry Dash/Payload/Geometry Dash.app/GeometryJump and open your text editor.  
 •Search http://www.boomlings.com/  
 •Change with your root link. Example: http://gdps.emreoyun.com/ (Careful! Need exact letter count)  
+NOTE: If you have additional folder in your link (Example: http://yourlink.com/red/ -> red is additional folder), you need search your link before database/ (Example: http://yourlink.com/red/database/ -> Search http://yourlink.com/red/)
 •Now, Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL2RhdGFiYXNlL3 (Base 64 Encoded -> http://www.boomlings.com/database/)  
 •Change with your root link encoded with base64 including database/. Example: http://gdps.emreoyun.com/database/ -> aHR0cDovL2dkcHMuZW1yZW95dW4uY29tL2RhdGFiYXNlL3 | [This is base64 encoder. Encode your web link to here.](https://www.base64encode.org/)  
 
