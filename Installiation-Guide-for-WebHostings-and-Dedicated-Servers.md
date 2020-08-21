@@ -1,11 +1,3 @@
-Hello Geometry Dashers
-
-EMREOYUN is here!
-
-And there is Installiation Guide of GDPS!
-
-Let's Start
-
 # Setup #
 This Category is divided for WebHostings and Dedicated Servers
 
