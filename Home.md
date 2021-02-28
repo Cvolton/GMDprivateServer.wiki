@@ -8,5 +8,5 @@ Here you can find some info related to install and discover GDPS.
 •[API-getGJLevel](https://github.com/Cvolton/GMDprivateServer/wiki/api-getGJLevel)  
 •[Creating Clients](https://github.com/Cvolton/GMDprivateServer/wiki/Creating-Windows,-Android-and-IOS-Apps)  
 •[Discord Bot Setup](https://github.com/Cvolton/GMDprivateServer/wiki/Discord-Bot-Setup)  
-•[Re-Uploaded Level Account Setup](https://github.com/Cvolton/GMDprivateServer/wiki/How-To-Set-up-Re-uploaded-Levels-To-Your-Re-upload-Account)  
-•[Installiation Guide for Servers](https://github.com/Cvolton/GMDprivateServer/wiki/Installiation-Guide-for-WebHostings-and-Dedicated-Servers)
+•[Reupload Account Setup](https://github.com/Cvolton/GMDprivateServer/wiki/How-To-Setup-A-Reupload-Account) 
+•[Installation Guide for Servers](https://github.com/Cvolton/GMDprivateServer/wiki/Installiation-Guide-for-WebHostings-and-Dedicated-Servers)
