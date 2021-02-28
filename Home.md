@@ -1,6 +1,6 @@
 Welcome to the GMDprivateServer wiki!
 
-Here you can find some info related to install and discover GDPS.
+Here you can find some info related to installing a GDPS and other things related to it.
 
 ## Current Wiki List:
 •[API](https://github.com/Cvolton/GMDprivateServer/wiki/api)  
