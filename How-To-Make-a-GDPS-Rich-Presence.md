@@ -3,7 +3,7 @@
 ***
 
 ## Requirements:
-* [Kyurime's](https://github.com/kyurime) gdrpc. You can download the latest version [here](https://github.com/kyurime/gdrpc/releases).
+* [Qimiko's](https://github.com/qimiko) gdrpc. You can download the latest version [here](https://github.com/qimiko/gdrpc/releases).
 * A fully functional GDPS.
 * A Text Editor like [Atom](https://atom.io), [Visual Studio Code](https://code.visualstudio.com/), or [Notepad++](https://notepad-plus-plus.org/downloads/)
 
