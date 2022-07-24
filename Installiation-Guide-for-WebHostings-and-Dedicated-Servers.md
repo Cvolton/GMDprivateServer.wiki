@@ -28,6 +28,6 @@ This Category is divided for WebHostings and Dedicated Servers
 9) Edit the links in GeometryDash.exe (some are base64 encoded since 2.1, remember that)[Refer Here](https://github.com/Cvolton/GMDprivateServer/wiki/Creating-Windows,-Android-and-IOS-Apps).
 ***
 # Any problems? #
-Feel free to write "Issues" tab.
+Feel free to write "Discussions" tab.
 
 Thanks for reading.
