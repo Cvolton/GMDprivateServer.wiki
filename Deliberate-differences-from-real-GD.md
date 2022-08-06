@@ -35,7 +35,7 @@ Players also have the option to share CP gained from a single level among multip
 Future plans: Add a config file allowing server owners to edit these values.
 
 ## Commands
-The comments system has built-in commands, comments beginning with `!` are reserved for these. If the command is succesful, the server returns a `-1` - `Comment upload failed.`. If it wasn't, the command will appear as a normal comment.
+The comments system has built-in commands, comments beginning with `!` are reserved for these. If the command is successful, the server returns a `-1` - `Comment upload failed.`. If it wasn't, the command will appear as a normal comment.
 
 ## Default downloads/likes
 All levels have 300 downloads and 100 likes upon uploading. The current reasoning for this is that this makes it easier to gain the 100 likes achievement. These defaults are set in the SQL database structure and may be changed in the future.
