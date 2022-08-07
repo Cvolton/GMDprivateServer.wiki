@@ -160,7 +160,7 @@ You need these files:
 
 •[WinRaR](https://rarlab.com)
   
-### WARNING: !!UNOFFICAL STEPS!! | THIS TUTORIAL SUGGESTED BY hiimjustin000 AND NOT TESTED  
+### WARNING: !!UNOFFICIAL STEPS!! | THIS TUTORIAL SUGGESTED BY hiimjustin000 AND NOT TESTED  
 •Go to Geometry Dash/Payload/Geometry Dash.app/GeometryJump and open your text editor.  
 •Search http://www.boomlings.com/  
 •Change with your root link. Example: http://gdps.emreoyun.com/ (Careful! Need exact letter count)  
