@@ -28,7 +28,7 @@ Please refer to the below table for awarded creator points differences:
 | Gauntlet |    0 CP |             1 CP |
 * Back in early 2017 Epic levels used to award 2 CP instead of 1, however this has since been changed by RobTop.
 
-Note that the table lists Epic levels as awarding 2 CP on private servers, however in practice, they usually actually award 4 CP. The reason is, that Epic levels are usually also Featured and Rated, which acumulates to 4 CP total. This means that the maximum a single level can award on real GD is 3 CP and 6 CP on private servers.
+Note that the table lists Epic levels as awarding 2 CP on private servers, however in practice, they usually actually award 4 CP. The reason is, that Epic levels are usually also Featured and Rated, which acumulates to 4 CP total. This behavior differs from real GD where featured levels without stars don't award CP at all. This means that the maximum a single level can award on real GD is 3 CP and 6 CP on private servers.
 
 Players also have the option to share CP gained from a single level among multiple people. This option can equally split creator points between multiple people _(example: 1 level awarding 4 CP -> 2 people, including creator: each gets 2 CP, 3 people: each gets 1.333 CP))_. Points gained from the level being a Daily or Gauntlet feature do not count into this split - these still go to the uploader directly.
 
