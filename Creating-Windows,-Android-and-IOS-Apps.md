@@ -1,5 +1,5 @@
 This wiki shows how to compile GD clients for your server.  
-# CAREFUL: You can't add or delete bytes to files, otherwise it will not work. If you get error about size change on Hex Editor, DON'T DO IT.
+# CAREFUL: You can't add or delete bytes to files, otherwise the client will not work. If you get error about size change on Hex Editor, leave them alone.
 
 ## Windows:
 Added by [EMREOYUN](https://github.com/emreoyun)
@@ -10,13 +10,13 @@ You need these programs:
 •[HxD](https://mh-nexus.de/en/downloads.php?product=HxD20)  
   
 Now Follow This Steps:  
-•Open Geometry Dash.exe with HxD Portable  
+•Open geometrydash.exe with HxD Portable  
 •Search http://www.boomlings.com/  
-•Change with your root link. Example: http://gdps.emreoyun.com/ (Careful! Need exact letter count)  
+•Change with your root link. Example: http://gdps.emreoyun.com/ (Exact letter count required)  
 
 ***
 
-NOTE: If you have additional folder in your link (Example: http://emreoyun.com/red/ -> red is additional folder), you need search your link before database/ (Example: http://emreoyun.com/red/database/ -> Search http://emreoyun.com/red/)
+NOTE: If you have an additional folder in your link (Example: http://emreoyun.com/red/ -> red is an additional folder), you need search your link before database/ (Example: http://emreoyun.com/red/database/ -> Search http://emreoyun.com/red/)
 
 ***
 
@@ -26,16 +26,16 @@ NOTE: If you have additional folder in your link (Example: http://emreoyun.com/r
 ***
 
 NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS STEPS:  
-•On Your Encoded Web Link, remove last "w==" and add "3" to fix it.  
+•On your encoded web link, remove the last "w==" and add "3" to fix it.  
 
 ***
 
 •Now Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL3 (Base 64 Encoded -> http://www.boomlings.com/)  
-•Change with your root link encoded with base64. Example: http://gdps.emreoyun.com/ -> aHR0cDovL2dkcHMuZW1yZW95dW4uY29tL3 
+•Change with your root link encoded with Base64. Example: http://gdps.emreoyun.com/ -> aHR0cDovL2dkcHMuZW1yZW95dW4uY29tL3 
 
 ***
 
-NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS STEPS:  
+NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE, DON'T CONTINUE AND FOLLOW THIS STEPS:  
 •On Your Encoded Web Link, remove last "w==" only and got fixes.  
 
 ***
