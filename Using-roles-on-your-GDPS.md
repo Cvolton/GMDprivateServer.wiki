@@ -17,8 +17,5 @@ Note: This tutorial uses phpMyAdmin.
 This step is much simpler.
 Make sure both the role and user exist first.
 
-1. Open up your database and go to the "roleassign" table. 
-2. Press the Insert button and set the assign id to some number. _This number can only be used once._
-3. Set the role id to the role id of the role you want to give. Set the account id to the account you want to give the role to.
-4. Click go. If you did it correctly, the user should have the role now.
+Tutorial work in progress.
   
