@@ -52,6 +52,7 @@ Added by Yeet#2560(Discord)
 Things You Need:
 
 •[APK Editor Pro (reuploaded my website)](http://emreoyun.keybase.pub/APK-Editor-Pro-1.9.7-emreoyun.com.apk)
+<br>If that link doesn't work, try [this](https://drive.google.com/file/d/1zqP-gHz07jK-HlkGP6ywZNpF9ADnhtTD/view?usp=sharing)
 
 •[HEX Editor](http://www.mediafire.com/file/9wq0p4hxhcqfhv8/HEX_Editor_v2.8.1_apkpure.com.apk/file)
 
