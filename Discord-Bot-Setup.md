@@ -1,3 +1,4 @@
+## Heroku removed the free tier on November 28, 2022. There are some solutions, both free and paid, at the bottom of this article.
 # Discord Setup
 You can use TheWylieMaster's Code, which You can get [here](https://github.com/wyliemaster/gdps-bot).
 
@@ -32,3 +33,17 @@ No Need to worry about making the [Profile](https://github.com/Wyliemaster/GDPS-
 # Need some support?
 
 If you need any help with the set up, you can ask Wylie in his GDPS which is also the [GDPS Bot discord server](https://discord.gg/r5KW2bR)
+
+# List of some hosting solutions (paid and free)
+### Free
+[Replit](replit.com) (use a site like uptimerobot.com or cron-job.org to keep alive) <br>
+[Glitch](glitch.com) (use a site like uptimerobot.com or cron-job.org to keep alive) <br>
+[Render](render.com) (use a site like uptimerobot.com or cron-job.org to keep alive) <br>
+
+### Paid
+[Heroku](heroku.com) <br>
+[DigitalOcean](cloud.digitalocean.com) <br>
+
+### Some that say free but also say pay by usage
+[AWS](aws.amazon.com) <br>
+[Google Cloud Services](cloud.google.com) <br>
