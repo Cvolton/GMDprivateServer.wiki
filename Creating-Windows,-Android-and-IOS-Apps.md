@@ -1,7 +1,32 @@
 This wiki shows how to compile GD clients for your server.  
 # CAREFUL: You can't add or delete bytes to files, otherwise the client will not work. If you get error about size change on Hex Editor, leave them alone.
-# This guide is not updated for 2.2 yet.
-## Windows:
+<details>
+  <summary><h2>Windows 2.2</h2></summary>
+
+  Originally added by [EMREOYUN](https://github.com/emreoyun)
+  <br>Updated for 2.2 by [km7dev](https://github.com/kingminer7) 
+
+### Text Version:
+You need these programs:  
+•[Geometry Dash PC](https://drive.google.com/file/d/1gF1seHep-s_fbfiyx5Qf_qxdS7-VF8Dq/view?usp=sharing)  
+•[HxD](https://mh-nexus.de/en/downloads.php?product=HxD20)  
+
+Now Follow This Steps:  
+•Open geometrydash.exe with HxD Portable  
+•Search https://www.boomlings.com/  
+•Change with your root link. Example: https://gdps.km7dev.codes/ (Exact letter count required)  
+
+***
+
+NOTE: If you have an additional folder in your link (Example: https://km7dev.codes/red/ -> red is an additional folder), you need search your link before database/ (Example: https://km7dev.codes/red/database/ -> Search https://km7dev.codes/red/)
+
+***
+ 
+•Save the file as yourgdpsname.exe  
+•Run and profit!!!  
+</details>
+<details>
+  <summary><h2>Windows 2.1 and Below</h2></summary>
 Added by [EMREOYUN](https://github.com/emreoyun)
 
 ### Text Version:
@@ -45,8 +70,8 @@ NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE, DON'T CONTINUE AND FOLLOW THIS STEPS:
 ### Video Tutorial:
 @Cvolton made a tutorial: [Watch Here](https://www.youtube.com/watch?v=jvYyE8BXhtc)  
 Note: I think it's outdated. So follow the text version.  
-
-## Android:
+</details>
+<details><summary><h2>Android 2.1 and below</h2></summary>:
 Added by Yeet#2560(Discord)
 
 Things You Need:
@@ -151,8 +176,8 @@ If it works Good Job :D
 If it didn't work DM me On Discord `Yeet#2560`
 
 That's all :)
-
-
+</details><details>
+<summary><h2>IOS 2.1 and below</h2></summary>
 ## IOS:
 Suggested by [hiimjustin000](https://github.com/hiimjustin000)
 
@@ -193,5 +218,6 @@ NOTE: IF YOUR APP DOESN'T WORK WELL, FOLLOW THIS STEPS:
 ***
  
 •Compress as ZIP and rename it to an IPA (Make sure you have hide file extensions off).  
+</details>
 
 ## Congratulations you created your client. If your client failed, you can ask the community.
