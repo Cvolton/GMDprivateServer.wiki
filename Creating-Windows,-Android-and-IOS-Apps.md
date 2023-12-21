@@ -1,6 +1,6 @@
 This wiki shows how to compile GD clients for your server.  
 # CAREFUL: You can't add or delete bytes to files, otherwise the client will not work. If you get error about size change on Hex Editor, leave them alone.
-
+# This guide is not updated for 2.2 yet.
 ## Windows:
 Added by [EMREOYUN](https://github.com/emreoyun)
 
