@@ -75,8 +75,8 @@ NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE, DON'T CONTINUE AND FOLLOW THIS STEPS:
 Note: I think it's outdated. So follow the text version.  
 </details>
 <details><summary><h2>Android 2.2</h2></summary>:
-Added by Yeet#2560(Discord)
-Changed to 2.2 by chepsgames (Discord)
+Added by Yeet#2560(Discord)<br>
+Updated to 2.2 by chepsgames (Discord)
 
 Things You Need:
 
