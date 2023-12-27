@@ -186,7 +186,7 @@ If it works Good Job :D
 If it didnt, please dm me on Discord (chepsgames) and i will update this guide to work
 
 That's all :)
-</details><details>
+</details>
 <details><summary><h2>Android 2.1 and below</h2></summary>:
 Added by Yeet#2560(Discord)
 
