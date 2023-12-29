@@ -76,12 +76,12 @@ Note: I think it's outdated. So follow the text version.
 </details>
 <details><summary><h2>Android 2.2</h2></summary>:
 Added by Yeet#2560(Discord)<br>
-Updated to 2.2 by chepsgames (Discord)
+Updated to 2.2 by chepsgames (Discord)<br>
+Reworded to be more clear by OmriOn
 
 Things You Need:
 
-•[APK Editor Pro (reuploaded my website)](http://emreoyun.keybase.pub/APK-Editor-Pro-1.9.7-emreoyun.com.apk)
-<br>If that link doesn't work, try [this](https://drive.google.com/file/d/1zqP-gHz07jK-HlkGP6ywZNpF9ADnhtTD/view?usp=sharing)
+•[APK Editor Pro](https://cdn.discordapp.com/attachments/1092823432330231848/1120371270220001342/APK_EDITOR_13_-_RUANG_DIGITAL_.apk?ex=659c118e&is=65899c8e&hm=f6e15246b39bd7a2e9b484f2ee529b88bdfbf930f084d5922407416dfc07172c&)
 
 •[HEX Editor](http://www.mediafire.com/file/9wq0p4hxhcqfhv8/HEX_Editor_v2.8.1_apkpure.com.apk/file)
 
@@ -91,15 +91,13 @@ Things You Need:
 
 Steps:
 
-•Download the GD APK file and open it with Apk Editor Pro and select simple edit
+•After downloading the GD APK File, open APK Editor Pro, select the GD Apk, And click on "Simple Edit"
 
-•Go to lib and then save the `libcocos2dcpp.so` in both the subfolders by tapping the floppy disk logo it will let you select what/where location the file will saved and make sure you saved it in the location that u know.
+•Go to the lib folder, and you will see 2 subfolders. Enter `arm64-v8a`, click the floppy disk icon next to `libcocos2dcpp.so` to save it, and make sure to save it in a folder where you know it came from `arm64-v8a`. For example: `/sdcard/GDPStest/arm64-v8a`. now go back to the lib folder, and enter the `armeabi-v7a` folder. In this folder, once again save `libcocos2dcpp.so`, this time in a different folder so you know its from `armeabi-v7a`. For example: `/sdcard/GDPStest/armeabi-v7a`.
 
-•Example: `/sdcard0/GDPStest`
+•Then click "close" in apk editor pro, then open the apk again, but this time select "Common Edit".
 
-•Then close to the app and open the app again but select common edit.
-
-•change the package name so it can't the original gd 
+•change the package name so it wont replace the original GD
 
 •Example:
 `com.robtopx.geometryjump` to
@@ -107,15 +105,13 @@ Steps:
 
 NOTE: make sure it has the same length as the old package name or the application won't work
 
-•Optional: You Can Rename The App if you want
+•You can also rename the app and change the icon, if you want.
 
-•After you Changed the package name tap the Save button then you need to wait
+•After you changed the package name, click "save" and wait for it to finish.
 
-•After you wait for a while it should be successful and go to the location of the app and rename it anything you want so it won't get replaced.  but don't remove`.apk` .
+•After it has finished, use a file manager of your choice to rename the APK File in `/sdcard/ApkEditor/tmp` so it doesn't get replaced.
 
-Location is `/sdcard/ApkEditor/tmp/gen_signed.apk`
-
-•Example: `gdpstestgen_signed.apk`
+•Example: `gdpstestbuild.apk`
 
 •Note For HEX Editor: to search the things that you do the buttons are `Find` and `Find Next` to replace check the `Find and Replace ` and `Replace All`.
 
@@ -159,7 +155,9 @@ NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS S
 
 •Example: `com.robtopx.geometryjump` to `com.gdpssxx.yourgdpsname`.
 
+
 •And Save by Tapping The Floppy Disk logo.
+•Now repeat the process with the file from `armeabi-v7a`.
 
 •Stuffs you need to know:
 •Normal Website (32+ items replaced)
@@ -171,9 +169,8 @@ NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS S
 
 •The GDPS we named is: `gdpstestgen_signed.apk` open it and select simple edit.
 
-•Go to lib and armabi and replace the `libcocos2dcpp.so` with the new one by tapping the pencil logo.
-
-•The location the we example is `sdcard0/GDPStest`
+•Go to lib and `armeabi-v7a` and replace the `libcocos2dcpp.so` with the new one by tapping the pencil logo.
+•Go into `arm64-v8a`, and replace the `libcocos2dcpp.so` there with your `arm64-v8a` `libcocos2dcpp.so`
 
 And Save.
 
@@ -183,7 +180,7 @@ And Save.
 
 If it works Good Job :D
 
-If it didnt, please dm me on Discord (chepsgames) and i will update this guide to work
+If it didnt, please dm chepgames or omrih and i will update this guide to work
 
 That's all :)
 </details>
