@@ -6,9 +6,6 @@ This wiki shows how to compile GD clients for your server.
   Originally added by [EMREOYUN](https://github.com/emreoyun)
   <br>Updated for 2.2 by [km7dev](https://github.com/kingminer7) 
 
-I have a tool to do this automatically. Keep in mind all limitations still apply there.
-https://files.km7dev.codes/quickgdps
-
 ### Text Version:
 You need these programs:  
 •[Geometry Dash PC](https://drive.google.com/file/d/1gF1seHep-s_fbfiyx5Qf_qxdS7-VF8Dq/view?usp=sharing)  
