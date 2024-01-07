@@ -6,7 +6,7 @@ Note: This tutorial uses phpMyAdmin.
 2. Press the Insert button and set the role id to some number. _This number can only be used once._
 3. Set the priority - if it's the highest role a user has, it shows over everything else.
 4. Set the name to whatever you want.
-5. Set all roles UNTIL modipCategory to 1 (yes) or 2 (no) based on if you want the role to have that. If you want the role to be given to everyone, set isDefault to 1.
+5. Set all roles UNTIL modipCategory to 1 (yes) or 0 (no) based on if you want the role to have that. If you want the role to be given to everyone, set isDefault to 1.
 <br/>_honestly im not sure what modipCategory does, so if someone knows, let me (kingminer7) know._
 6. Set commentColor to what color you want the comments in RGB. Make sure there are no spaces! Format like XXX,XXX,XXX 
 <br>Example: A shade of cyan is 000,174,255 | Here's [Google's color picker](www.google.com/search?q=rgb+color+picker)
