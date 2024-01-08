@@ -6,15 +6,20 @@ This wiki shows how to compile GD clients for your server.
   Originally added by [EMREOYUN](https://github.com/emreoyun)
   <br>Updated for 2.2 by [km7dev](https://github.com/kingminer7) 
 
-### Text Version:
 You need these programs:  
 •[Geometry Dash PC](https://drive.google.com/file/d/1gF1seHep-s_fbfiyx5Qf_qxdS7-VF8Dq/view?usp=sharing)  
 •[HxD](https://mh-nexus.de/en/downloads.php?product=HxD20)  
 
 Now Follow This Steps:  
-•Open geometrydash.exe with HxD Portable  
-•Search https://www.boomlings.com/  
-•Change with your root link. Example: https://gdps.km7dev.codes/ (Exact letter count required)  
+• Open geometrydash.exe with HxD Portable  
+
+• Search https://www.boomlings.com/  
+
+• Change with your root link. Example: https://gdps.km7dev.codes/ (Exact letter count required)
+
+• Convert `http://www.boomlings.com` and `http://gdps.km7dev.codes` to base64 (RobTop: `aHR0cDovL3d3dy5ib29tbGluZ3MuY29t`, Example: `aHR0cDovL2dkcHMua203ZGV2LmNvZGVz`)
+
+• Change RobTop's base64 link to yours, should show 1 replaced link (*its required for gauntlets to work*)
 
 ***
 
