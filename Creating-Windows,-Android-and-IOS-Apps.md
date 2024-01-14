@@ -13,11 +13,11 @@ You need these programs:
 Now Follow This Steps:  
 • Open geometrydash.exe with HxD Portable  
 
-• Search https://www.boomlings.com/  
+• Search https://www.boomlings.com/database
 
-• Change with your root link. Example: https://gdps.km7dev.codes/ (Exact letter count required)
+• Change with your root link. Example: https://gdps.km7dev.codes/database (Be sure, that your link is **34 characters long**!)
 
-• Convert `http://www.boomlings.com` and `http://gdps.km7dev.codes` to base64 (RobTop: `aHR0cDovL3d3dy5ib29tbGluZ3MuY29t`, Example: `aHR0cDovL2dkcHMua203ZGV2LmNvZGVz`)
+• Convert `http://www.boomlings.com/database` and `http://gdps.km7dev.codes/database` to base64 (RobTop: `aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL2RhdGFiYXNl`, Example: `aHR0cDovL2dkcHMua203ZGV2LmNvZGVzL2RhdGFiYXNl`)
 
 • Change RobTop's base64 link to yours, should show 1 replaced link (*its required for gauntlets to work*)
 
