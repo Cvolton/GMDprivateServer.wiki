@@ -336,3 +336,5 @@ NOTE: IF YOUR APP DOESN'T WORK WELL, FOLLOW THIS STEPS:
 </details>
 
 ## Congratulations you created your client. If your client failed, you can ask the community.
+
+[Note: I've created a library for versions. It's not very complete yet, but it's got 2.11 and some 2.2 versions.](https://github.com/Kingminer7/gdps-versions)
