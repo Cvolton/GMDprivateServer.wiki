@@ -292,6 +292,22 @@ If it didn't work DM me On Discord `Yeet#2560`
 
 That's all :)
 </details><details>
+
+<summary><h2>IOS 2.2</h2></summary>
+By <a href="https://dimisaio.be" target="_blank">DimisAIO</a>
+
+1. Download the <a href="https://github.com/DimisAIO/2.2-iOS/releases" target="_blank">2.2 iOS maker</a>
+
+2. Open the program. Input will look like the following <br>
+Name: Any <br>
+Bundle ID: something like com.robtop.geometryjump (23 characters!) <br>
+URL: GDPS url like https://examplegdps.ps.fhgdps.com/ (33 characters!) <br>
+
+3. Wait until the IPA file is built <br>
+
+4. Enjoy!
+</details>
+<details>
 <summary><h2>IOS 2.1 and below</h2></summary>
 ## IOS:
 Suggested by [hiimjustin000](https://github.com/hiimjustin000)
