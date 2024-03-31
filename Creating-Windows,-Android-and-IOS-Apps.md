@@ -7,7 +7,7 @@ This wiki shows how to compile GD clients for your server.
   <br>Updated for 2.2 by [km7dev](https://github.com/kingminer7) 
 
 You need these programs:  
-•[Geometry Dash PC](https://drive.google.com/file/d/1gF1seHep-s_fbfiyx5Qf_qxdS7-VF8Dq/view?usp=sharing)  
+•[Geometry Dash PC](https://github.com/Kingminer7/gdps-versions/releases/download/2.204/2.204.Windows.zip)  
 •[HxD](https://mh-nexus.de/en/downloads.php?product=HxD20)  
 
 Now Follow This Steps:  
