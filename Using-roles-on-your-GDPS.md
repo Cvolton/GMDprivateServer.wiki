@@ -9,7 +9,7 @@ Note: This tutorial uses phpMyAdmin.
 5. Set all roles UNTIL modipCategory to 1 (yes) or 0 (no) based on if you want the role to have that. If you want the role to be given to everyone, set isDefault to 1.
 <br/>_honestly im not sure what modipCategory does, so if someone knows, let me (kingminer7) know._
 6. Set commentColor to what color you want the comments in RGB. Make sure there are no spaces! Format like XXX,XXX,XXX 
-<br>Example: A shade of cyan is 000,174,255 | Here's [Google's color picker](www.google.com/search?q=rgb+color+picker)
+<br>Example: A shade of cyan is 000,174,255 | Here's [Google's color picker](https://www.google.com/search?q=rgb+color+picker)
 7. Set the modBadgeLevel to what badge you want to show. 1 is the Moderator badge (yellow and blue) and 2 is the Elder Moderator badge (pink and green)
 8. Click go and your role should have been created.
 
