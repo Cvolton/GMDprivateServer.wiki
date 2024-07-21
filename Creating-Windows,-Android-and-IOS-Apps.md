@@ -76,6 +76,37 @@ NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE, DON'T CONTINUE AND FOLLOW THIS STEPS:
 @Cvolton made a tutorial: [Watch Here](https://www.youtube.com/watch?v=jvYyE8BXhtc)  
 Note: I think it's outdated. So follow the text version.  
 </details>
+
+<details>
+<summary><h2>Mac 2.2</h2></summary>
+  Added by @AToska21 (discord @ssdrive)
+
+<br />You need these programs:  
+• Geometry Dash (get it on steam, no pirating here!)  
+• [Hex Fiend](https://github.com/HexFiend/HexFiend/releases)  
+
+Steps:  
+• Go to your GeometryDash.app  
+
+• Right click and click "Show Package Content".
+
+• Go to Contents/MacOS.
+
+• Make a backup of the "GeometryDash" file somewhere safe.
+
+• Open the "GeometryDash" (not the backup!) file in Hex Fiend.
+
+• Open the Find menu (Cmd+F) and search for `https://www.boomlings.com/database` and replace it with your GDPS. (e.g. `https://gdps_server_ab.example.com`. make sure it's 33 characters!)
+
+• Convert `http://www.boomlings.com/database` and your GDPS link (e.g. `http://gdps_server_ab.example.com` to base64 (RobTop: `aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL2RhdGFiYXNl`, Example: `aHR0cDovL2dkcHNfc2VydmVyX2FiLmV4YW1wbGUuY29t`)
+
+• Change RobTop's base64 link to yours, should show 2 replaced links (*It's required for gauntlets to work.*)
+
+• Now, open a Terminal and run this command: `codesign --deep --force --verify --verbose --sign - ~/Library/Application\ Support/Steam/steamapps/common/Geometry\ Dash/Geometry\ Dash.app`. (This is required for the application to start. Change the directory if you have your Steam games installed somewhere else.
+
+• Open Geometry Dash from Steam. (this is required due to the Steam API embedded into GD's mac version.
+</details>
+
 <details><summary><h2>Android 2.2</h2></summary>:
 Added by Yeet#2560(Discord)<br>
 Updated to 2.2 by chepsgames (Discord)<br>
