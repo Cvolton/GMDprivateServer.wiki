@@ -23,9 +23,12 @@ Please refer to the below table for awarded creator points differences:
 |----------|---------|------------------|
 | Rated    |    1 CP |             1 CP |
 | Featured |    1 CP |             1 CP |
-| Epic     |   1 CP* |             2 CP |
+| Epic     |   1 CP* |             1 CP |
+| Legendary|    1 CP |             1 CP |
+| Mythic   |    1 CP |             1 CP |
 | Daily    |    0 CP |             1 CP |
 | Gauntlet |    0 CP |             1 CP |
+| Map-Pack |    0 CP |             1 CP |
 * Back in early 2017 Epic levels used to award 2 CP instead of 1, however this has since been changed by RobTop.
 
 Note that the table lists Epic levels as awarding 2 CP on private servers, however in practice, they usually actually award 4 CP. The reason is, that Epic levels are usually also Featured and Rated, which acumulates to 4 CP total. This behavior differs from real GD where featured levels without stars don't award CP at all. This means that the maximum a single level can award on real GD is 3 CP and 6 CP on private servers.
