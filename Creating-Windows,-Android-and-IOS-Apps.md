@@ -60,7 +60,7 @@ NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS S
 
 ***
 
-•Now Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL3 (Base 64 Encoded -> http://www.boomlings.com/)  
+•Now Search aHR0cDovL3d3dy5ib29tbGluZ3MuY29tL (Base 64 Encoded -> http://www.boomlings.com/)  
 •Change with your root link encoded with Base64. Example: http://gdps.emreoyun.com/ -> aHR0cDovL2dkcHMuZW1yZW95dW4uY29tL3 
 
 ***
