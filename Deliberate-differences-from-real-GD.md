@@ -43,9 +43,6 @@ The comments system has built-in commands, comments beginning with `!` are reser
 ## Default downloads/likes
 All levels have 300 downloads and 100 likes upon uploading. The current reasoning for this is that this makes it easier to gain the 100 likes achievement. These defaults are set in the SQL database structure and may be changed in the future.
 
-## Sakujes April fools joke
-On April 1st every year, all leaderboards will display `Sakujes` with 999 stars instead of legitimate players. This is only a visual thing and is changed back the day after.
-
 ## Account activation
 Account activation using e-mail is not implemented. All accounts are activated by default, however server owners do have the option to enable an optional requirement to activate accounts with a captcha in `config/security.php`. The user-facing endpoint for this part of the activation is `tools/activateAccount.php`.
 
