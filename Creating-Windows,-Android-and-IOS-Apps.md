@@ -344,7 +344,7 @@ URL: GDPS url like https://examplegdps.ps.fhgdps.com/ (33 characters!) <br>
 Suggested by [hiimjustin000](https://github.com/hiimjustin000)
 
 You need these files:  
-•[Geometry Dash IPA File(Installer for IOS)(Updated: April 2023)](https://emreoyun.tk/uploads/GD-v2.11-(emreoyun.tk).ipa) If this file is not available, send e-mail to [here](mailto:emre0447@gmail.com)
+•[Geometry Dash IPA File(Installer for IOS)(Updated: November 2025)](https://emreoyun.tr/uploads/GD-v2.11-(emreoyun.tr).ipa) If this file is not available, send e-mail to [here](mailto:emre0447@gmail.com)
 
 •[WinRaR](https://rarlab.com)
   
