@@ -32,7 +32,8 @@ NOTE: If you have an additional folder in your link (Example: https://km7dev.cod
 </details>
 <details>
   <summary><h2>Windows 2.1 and Below</h2></summary>
-Added by [EMREOYUN](https://github.com/emreoyun)
+
+  Added by [EMREOYUN](https://github.com/emreoyun)
 
 ### Text Version:
 You need these programs:  
