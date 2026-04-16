@@ -56,7 +56,7 @@ NOTE: If you have an additional folder in your link (Example: http://emreoyun.co
 
 ***
 
-NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS STEPS:  
+NOTE: IF YOU GET A SIZE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THESE STEPS:  
 •On your encoded web link, remove the last "w==" and add "3" to fix it.  
 
 ***
@@ -66,8 +66,8 @@ NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THIS S
 
 ***
 
-NOTE: IF YOU GET ERROR ABOUT SIZE CHANGE, DON'T CONTINUE AND FOLLOW THIS STEPS:  
-•On Your Encoded Web Link, remove last "w==" only and got fixes.  
+NOTE: IF YOU GET A SIZE CHANGE ERROR, DON'T CONTINUE AND FOLLOW THESE STEPS:  
+•On Your Encoded Web Link, remove the last "w==" only.  
 
 ***
  
@@ -121,7 +121,7 @@ Things You Need:
 
 •[Geometry Dash 2.2 Apk File](https://www.dropbox.com/scl/fi/855ps3e0bspi9qkswtqbc/Geometry-Dash_v2.2.13.build.38-Uni.apk?rlkey=lx12jjjno9f97rk0r0voeok02&dl=0)
 
-•Your Brain
+•Your Brain (obviously)
 
 Steps:
 
@@ -156,7 +156,7 @@ https://www.boomlings.com/database and https://www.boomlings.com/databas
 
 ***
 
-NOTE: If you have additional folder in your link (Example: http://emreoyun.com/red/ -> red is additional folder), you need search your link before database/ (Example: http://emreoyun.com/red/database/ -> Search http://emreoyun.com/red/)
+NOTE: If you have additional folder in your link (Example: http://emreoyun.com/red/ -> red is additional folder), you need to search your link before database/ (Example: http://emreoyun.com/red/database/ -> Search http://emreoyun.com/red/)
 
 ***
 
